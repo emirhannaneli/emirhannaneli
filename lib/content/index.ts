@@ -5,7 +5,7 @@ export type DeepPartial<T> = T extends object ? { [K in keyof T]?: DeepPartial<T
 export interface SiteContent {
   meta: { title: string; description: string };
   nav: Record<NavId, string>;
-  hero: { kicker: string; tagline: string; ctaPrimary: string; ctaSecondary: string };
+  hero: { kicker: string; headline: { top: string; bottom: string }; tagline: string; ctaPrimary: string; ctaSecondary: string };
   about: { heading: string; body: string };
   statLabels: Record<StatId, string>;
   skills: { heading: string; sub: string; groupTitles: Record<SkillGroupId, string> };

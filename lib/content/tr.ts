@@ -9,6 +9,7 @@ const tr: DeepPartial<SiteContent> = {
   nav: { about: "Hakkımda", skills: "Yetenekler", projects: "Projeler", experience: "Deneyim", contact: "İletişim" },
   hero: {
     kicker: "Türkiye · Full-Stack Geliştirici",
+    headline: { top: "Full-Stack", bottom: "Geliştirici" },
     tagline:
       "Kotlin & Spring Boot ile ölçeklenebilir mikroservisler ve güvenli, yüksek performanslı API'ler tasarlar; üzerine Next.js, React ve React Native ile web ve mobil ürünleri geliştiririm.",
     ctaPrimary: "İletişime geç",

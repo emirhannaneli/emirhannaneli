@@ -9,6 +9,7 @@ const en: SiteContent = {
   nav: { about: "About", skills: "Skills", projects: "Projects", experience: "Experience", contact: "Contact" },
   hero: {
     kicker: "Based in Türkiye · Full-Stack Developer",
+    headline: { top: "Full-Stack", bottom: "Developer" },
     tagline:
       "I architect scalable microservices and secure, high-performance APIs with Kotlin & Spring Boot — then build the web and mobile products on top with Next.js, React and React Native.",
     ctaPrimary: "Get in touch",

@@ -8,6 +8,7 @@ uniform vec2 u_res;
 uniform float u_time;
 uniform vec2 u_mouse;
 uniform float u_dark;
+uniform float u_calm;
 
 float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7))) * 43758.5453123); }
 float noise(vec2 p){
@@ -57,6 +58,7 @@ void main(){
 
   float alpha = (ribbon*0.8 + base*0.32 + aura*0.65) * guard;
   alpha *= mix(0.6, 1.0, u_dark);
+  alpha *= u_calm; // pull the bloom back on narrow viewports so it can't wash out the full-width text
   gl_FragColor = vec4(col, clamp(alpha, 0.0, 0.95));
 }`;
 
@@ -95,17 +97,20 @@ export function HeroAurora() {
     const uTime = gl.getUniformLocation(prog, "u_time");
     const uMouse = gl.getUniformLocation(prog, "u_mouse");
     const uDark = gl.getUniformLocation(prog, "u_dark");
+    const uCalm = gl.getUniformLocation(prog, "u_calm");
 
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const mouse = { x: 0.5, y: 0.42, tx: 0.5, ty: 0.42 };
     let raf = 0;
     let running = true;
+    let calm = 1; // 1 on desktop, easing to ~0.45 on narrow screens where text spans full width
 
     const resize = () => {
       const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
       canvas.width = Math.max(1, Math.floor(host.clientWidth * dpr));
       canvas.height = Math.max(1, Math.floor(host.clientHeight * dpr));
       gl.viewport(0, 0, canvas.width, canvas.height);
+      calm = 0.45 + 0.55 * Math.min(Math.max((host.clientWidth - 600) / 500, 0), 1);
     };
     resize();
     const ro = new ResizeObserver(resize);
@@ -126,6 +131,7 @@ export function HeroAurora() {
       gl.uniform1f(uTime, reduce ? 9.0 : (now - start) / 1000);
       gl.uniform2f(uMouse, mouse.x, mouse.y);
       gl.uniform1f(uDark, document.documentElement.getAttribute("data-theme") === "light" ? 0.0 : 1.0);
+      gl.uniform1f(uCalm, calm);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
       if (running && !reduce) raf = requestAnimationFrame(draw);
     };
