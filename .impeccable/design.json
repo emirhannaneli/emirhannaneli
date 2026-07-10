@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-07-10T14:55:00.000Z",
+  "title": "Design System: Emirhan Naneli — Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "signal-blue": {
+        "role": "primary",
+        "displayName": "Signal Blue",
+        "canonical": "oklch(0.68 0.16 264)",
+        "tonalRamp": ["oklch(0.22 0.08 264)", "oklch(0.31 0.11 264)", "oklch(0.40 0.14 264)", "oklch(0.49 0.16 264)", "oklch(0.58 0.16 264)", "oklch(0.68 0.16 264)", "oklch(0.80 0.11 264)", "oklch(0.93 0.05 264)"]
+      },
+      "signal-blue-deep": {
+        "role": "primary",
+        "displayName": "Signal Blue Deep",
+        "canonical": "oklch(0.56 0.17 264)",
+        "purpose": "AA-safe fill for solid buttons: white text reaches >=4.5:1 (dark #3f6fe0 = 4.6:1; #5b8cff is only 3.16:1). Glow around buttons stays the brighter Signal Blue."
+      },
+      "ember-coral": {
+        "role": "secondary",
+        "displayName": "Ember Coral",
+        "canonical": "oklch(0.76 0.14 40)",
+        "tonalRamp": ["oklch(0.28 0.07 40)", "oklch(0.38 0.10 40)", "oklch(0.48 0.12 40)", "oklch(0.58 0.14 40)", "oklch(0.67 0.14 40)", "oklch(0.76 0.14 40)", "oklch(0.86 0.09 40)", "oklch(0.94 0.04 40)"]
+      },
+      "void": {
+        "role": "neutral",
+        "displayName": "Void",
+        "canonical": "oklch(0.15 0.02 260)",
+        "tonalRamp": ["oklch(0.12 0.02 260)", "oklch(0.18 0.02 260)", "oklch(0.28 0.02 260)", "oklch(0.40 0.02 260)", "oklch(0.54 0.02 260)", "oklch(0.68 0.02 260)", "oklch(0.82 0.015 260)", "oklch(0.95 0.01 260)"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(0.95 0.008 260)",
+        "tonalRamp": ["oklch(0.20 0.02 260)", "oklch(0.32 0.02 260)", "oklch(0.45 0.02 260)", "oklch(0.58 0.02 260)", "oklch(0.70 0.015 260)", "oklch(0.82 0.012 260)", "oklch(0.90 0.01 260)", "oklch(0.95 0.008 260)"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero headline only; split solid + outlined-stroke second line." },
+      "headline": { "displayName": "Headline", "purpose": "Large about-statement and lead paragraphs where type carries visual weight." },
+      "stat": { "displayName": "Stat", "purpose": "Credibility numbers inside glass panels." },
+      "body": { "displayName": "Body", "purpose": "Taglines and running copy, Ink Dim, capped ~32em." },
+      "label": { "displayName": "Label", "purpose": "Mono section markers, chips, kicker, marquee tokens." },
+      "action": { "displayName": "Action", "purpose": "Button labels and nav wordmark; the one 15px interactive-text size between Label and Body." }
+    },
+    "shadows": [
+      { "name": "panel-float", "value": "0 24px 70px -28px rgba(0,0,0,0.7)", "purpose": "Soft lift under dark-theme glass panels, paired with inset top spec." },
+      { "name": "panel-float-light", "value": "0 26px 60px -30px rgba(28,40,75,0.32)", "purpose": "Light-theme panel lift." },
+      { "name": "panel-spec", "value": "inset 0 1px 0 rgba(255,255,255,0.22)", "purpose": "Inset specular top edge on every glass surface." },
+      { "name": "cta-glow", "value": "0 12px 30px -12px #5b8cff, inset 0 1px 0 rgba(255,255,255,0.35)", "purpose": "Primary button casting its own accent-colored light." }
+    ],
+    "motion": [
+      { "name": "ease-out-quint", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Reveal entrances and standard transitions." },
+      { "name": "reveal", "value": "opacity .55s cubic-bezier(.22,1,.36,1), transform .55s cubic-bezier(.22,1,.36,1)", "purpose": "Scroll reveal: opacity + 18px translateY, JS-gated so no-JS shows content." },
+      { "name": "theme-swap", "value": "background .5s ease, color .5s ease", "purpose": "Dark/light theme cross-fade on body." },
+      { "name": "marquee", "value": "emnMarquee 28s linear infinite", "purpose": "Hero tech ticker; pauses on hover/focus and while tab hidden." },
+      { "name": "float-blob", "value": "emnFloatA/B/C 18-26s ease-in-out infinite", "purpose": "Ambient aurora blobs behind the hero." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "860px", "purpose": "Collapse two-column grids to one; hide inline nav links; shrink hero clamp." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The Get-in-touch CTA — Signal Blue fill casting its own glow.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#contact\">Get in touch</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; background: #5b8cff; color: #fff; font-family: 'Hanken Grotesk', system-ui, sans-serif; font-size: 15px; font-weight: 600; text-decoration: none; padding: 14px 22px; border-radius: 13px; box-shadow: 0 12px 30px -12px #5b8cff, inset 0 1px 0 rgba(255,255,255,0.35); transition: transform .2s cubic-bezier(.22,1,.36,1); } .ds-btn-primary:hover { transform: translateY(-2px); } .ds-btn-primary:focus-visible { outline: 2px solid #5b8cff; outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button (glass)",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "The quieter Download-CV path — translucent glass.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"/cv.pdf\" download>Download CV</a>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 9px; color: #eef1f7; font-family: 'Hanken Grotesk', system-ui, sans-serif; font-size: 15px; font-weight: 600; text-decoration: none; padding: 14px 20px; border-radius: 13px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.18); box-shadow: 0 24px 70px -28px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.22); backdrop-filter: blur(22px) saturate(160%); transition: border-color .2s; } .ds-btn-secondary:hover { border-color: #5b8cff; } .ds-btn-secondary:focus-visible { outline: 2px solid #5b8cff; outline-offset: 2px; }"
+    },
+    {
+      "name": "Skill Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Mono token chip; border shifts to Signal Blue on hover.",
+      "html": "<span class=\"ds-skill-chip\">Kotlin</span>",
+      "css": ".ds-skill-chip { display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 9px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.10); font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: #eef1f7; transition: border-color .2s; } .ds-skill-chip:hover { border-color: #5b8cff; }"
+    },
+    {
+      "name": "Glass Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "The signature liquid-glass surface with pointer-tracked highlight.",
+      "html": "<div class=\"ds-panel\"><div class=\"ds-panel-stat\">4+</div><div class=\"ds-panel-label\">Years of experience</div></div>",
+      "css": ".ds-panel { position: relative; padding: 22px; border-radius: 20px; background: rgba(255,255,255,0.045); border: 1px solid rgba(255,255,255,0.10); box-shadow: 0 24px 70px -28px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.22); backdrop-filter: blur(22px) saturate(160%); overflow: hidden; } .ds-panel::after { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; background: radial-gradient(300px circle at var(--gx,50%) var(--gy,50%), rgba(255,255,255,0.17), transparent 58%); opacity: 0; transition: opacity .4s ease; } .ds-panel:hover::after { opacity: 1; } .ds-panel-stat { font-family: 'Bricolage Grotesque', system-ui, sans-serif; font-weight: 800; font-size: clamp(28px,3.6vw,40px); line-height: 1; color: #eef1f7; } .ds-panel-label { margin-top: 8px; font-family: 'Hanken Grotesk', system-ui, sans-serif; font-size: 12.5px; color: #9aa6b8; }"
+    },
+    {
+      "name": "Section Marker",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "The numbered mono section label — sequence number in Signal Blue, rule line, faint heading.",
+      "html": "<div class=\"ds-marker\"><span class=\"ds-marker-num\">01</span><span class=\"ds-marker-rule\"></span><h2 class=\"ds-marker-h\">About</h2></div>",
+      "css": ".ds-marker { display: flex; align-items: center; gap: 14px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; } .ds-marker-num { color: #5b8cff; } .ds-marker-rule { width: 30px; height: 1px; background: rgba(255,255,255,0.18); } .ds-marker-h { margin: 0; font-size: 13px; font-weight: 500; color: #5a6678; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Liquid Glass Atelier",
+    "overview": "The whole surface is a workshop of refraction. A near-black void holds panels of translucent, blurred, specular glass that catch a pointer-driven highlight and refract the aurora drifting behind the hero. The material is the message: for a full-stack developer, the polish of the glass is a work sample. The register is composed confidence — exact and understated in what it says, ambitious and high-craft in how it looks. Type is a tight grotesque at extreme weight and negative tracking; color is restrained to a luminous cool base with a single Signal Blue that acts and points.",
+    "keyCharacteristics": [
+      "Dark-first default, with a full luminous light theme.",
+      "Liquid glass as the signature material: backdrop-blur, inset spec, pointer-reactive glow.",
+      "One directional accent (Signal Blue) over a cool near-black void; warmth held in reserve as rare Ember Coral.",
+      "Grotesque type at heavy weight and tight tracking; JetBrains Mono for engineered labels.",
+      "Motion is orchestrated but pauseable and fully reduced-motion aware."
+    ],
+    "rules": [
+      { "name": "The Signal Rule", "body": "Signal Blue is the only accent that touches interactive elements. If it's blue, it does something. Ember Coral and Violet Glow live in the ambient aurora and nowhere near a control.", "section": "colors" },
+      { "name": "The Cool-Void Rule", "body": "The base is cool near-black (dark) and cool off-white (light) — chroma sits toward blue, never toward warm cream. The AI-default warm-neutral paper is prohibited.", "section": "colors" },
+      { "name": "The Split-Weight Rule", "body": "The hero headline pairs solid extra-bold against an outlined stroke line. That contrast is the identity; don't flatten both lines to solid.", "section": "typography" },
+      { "name": "The Mono-Is-A-Label Rule", "body": "JetBrains Mono is for short labels, markers, and tokens only — never body copy.", "section": "typography" },
+      { "name": "The Glass-Not-Shadow Rule", "body": "Reach for translucency, blur, and inset spec first; use the soft float shadow to seat the panel, never a hard dark drop shadow.", "section": "elevation" },
+      { "name": "The Graceful-Fallback Rule", "body": "Every glass surface degrades to panel-solid under prefers-reduced-transparency and @supports not (backdrop-filter). Glass is an enhancement, never a dependency.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do default to the dark theme and keep the light theme a true cool off-white, never a warm cream.",
+      "Do reserve Signal Blue for things that act — CTAs, links, markers, focus rings, chip-hover.",
+      "Do build depth from glass: translucency + blur(22px) saturate(160%) + inset spec, seated by one soft float shadow.",
+      "Do keep the split-weight hero headline and the pointer-tracked panel glow — they are the identity.",
+      "Do ship every glass surface with its panel-solid fallback and honor prefers-reduced-motion / prefers-reduced-transparency.",
+      "Do hold body/interactive contrast to WCAG 2.1 AA in both themes."
+    ],
+    "donts": [
+      "Don't ship a generic template portfolio or the interchangeable 'hi I'm a dev' theme.",
+      "Don't use gradient text, an eyebrow above every section, or identical icon-and-heading card grids.",
+      "Don't go loud dev-bro: no neon, no emoji, no hype copy, no attention-only animation.",
+      "Don't drift into corporate/enterprise stiffness — stock photography, jargon, soulless SaaS-brochure tone.",
+      "Don't warm the neutrals toward cream; chroma leans blue.",
+      "Don't use JetBrains Mono for body copy, or flatten the hero's split-weight lines to a single solid weight.",
+      "Don't replace luminous glass with opaque 2014-style cards and hard dark drop shadows."
+    ]
+  }
+}
