@@ -24,6 +24,9 @@ Most of these run in production.
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [keycloak-shadcn](https://github.com/emirhannaneli/keycloak-shadcn) | Keycloak theme starter with 21+ customised pages and multi-language support | React, Keycloakify, shadcn/ui |
+| [coding-principles](https://github.com/emirhannaneli/coding-principles) | Agent skill that steers AI coding agents toward readable, minimal and modular code, with Kotlin, Java and Spring Boot references | Claude Code, Codex, Antigravity |
+| [havit-console](https://github.com/emirhannaneli/havit-console) | Desktop control center for Havit gaming peripherals, built on clean-room reverse engineering of the USB HID protocols | Rust, Tauri, React |
+| [open-trcc](https://github.com/emirhannaneli/open-trcc) | Control center for Thermalright Digital ARGB coolers on Linux, Windows and macOS, with live telemetry and lighting control | Rust, Tauri, React |
 | [simple-backup](https://github.com/emirhannaneli/simple-backup) | Self-hosted database backup manager with scheduling, a REST API and webhooks for MySQL, PostgreSQL and MongoDB | TypeScript, Docker |
 | [service-utils](https://github.com/emirhannaneli/service-utils) | Utilities, base abstractions and ecosystem helpers that cut Spring Boot boilerplate | Kotlin, Spring Boot |
 | [paytr-java-sdk](https://github.com/emirhannaneli/paytr-java-sdk) | PayTR payment gateway SDK: payment requests, callback verification and refunds | Kotlin, Java |
@@ -34,7 +37,7 @@ Most of these run in production.
 | --- | --- |
 | **Backend** | Kotlin, Java, Spring Boot, Spring Cloud, Spring Security, Hibernate, REST, GraphQL, WebSocket, OAuth2 |
 | **Data & messaging** | PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, Kafka, RabbitMQ |
-| **Web & mobile** | TypeScript, React, Next.js, React Native, Expo, Tailwind CSS |
+| **Web, mobile & desktop** | TypeScript, React, Next.js, React Native, Expo, Tailwind CSS, Rust, Tauri |
 | **Ops** | Docker, Kubernetes, Docker Swarm, Vault, Grafana, Linux |
 
 ## Contact
