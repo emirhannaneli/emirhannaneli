@@ -45,7 +45,7 @@ export const skillGroups = [
   { id: "languages", icon: "layers", items: ["Java", "Kotlin", "Spring Boot", "Spring Data", "Spring Security", "Spring Cloud", "Spring AOP", "Hibernate", "JPA", "OpenFeign"] },
   { id: "apis", icon: "api", items: ["REST", "GraphQL", "WebSocket", "Microservices", "OAuth2", "API Gateway", "Eureka", "Unit Testing"] },
   { id: "data", icon: "db", items: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Elasticsearch", "Apache Kafka", "RabbitMQ"] },
-  { id: "frontend", icon: "globe", items: ["TypeScript", "React", "Next.js", "React Native", "Expo", "Tailwind CSS", "Python", "LangChain"] },
+  { id: "frontend", icon: "globe", items: ["TypeScript", "React", "Next.js", "React Native", "Expo", "Tailwind CSS", "Tauri", "Rust", "Python", "LangChain"] },
   { id: "devops", icon: "cloud", items: ["Docker", "Kubernetes", "Docker Swarm", "Vault", "Grafana", "Maven", "Gradle", "Git", "Linux"] },
 ] as const satisfies readonly { id: string; icon: IconName; items: readonly string[] }[];
 
@@ -56,6 +56,8 @@ export const projects = [
   { id: "paytr-java-sdk", title: "PayTR Java SDK", lang: "Kotlin", dotColor: "#a97bff", year: "2024", stars: "0", tags: ["Kotlin", "Payments", "SDK"], link: "https://github.com/emirhannaneli/paytr-java-sdk" },
   { id: "simple-backup", title: "simple-backup", lang: "TypeScript", dotColor: "#3da9fc", year: "2025", stars: "1", tags: ["TypeScript", "Docker", "DevOps"], link: "https://github.com/emirhannaneli/simple-backup" },
   { id: "keycloak-shadcn", title: "keycloak-shadcn", lang: "TypeScript", dotColor: "#3da9fc", year: "2025", stars: "8", tags: ["React", "Keycloak", "shadcn/ui"], link: "https://github.com/emirhannaneli/keycloak-shadcn" },
+  { id: "havit-console", title: "Havit Console", lang: "TypeScript", dotColor: "#3da9fc", year: "2026", stars: "2", tags: ["Rust", "Tauri", "React"], link: "https://github.com/emirhannaneli/havit-console" },
+  { id: "open-trcc", title: "Open TRCC", lang: "Rust", dotColor: "#dea584", year: "2026", stars: "0", tags: ["Rust", "Tauri", "Hardware"], link: "https://github.com/emirhannaneli/open-trcc" },
 ] as const;
 
 /** Experience entries — ids + order; all text is translated in lib/content/* by id. */

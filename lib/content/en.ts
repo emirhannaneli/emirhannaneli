@@ -27,7 +27,7 @@ const en: SiteContent = {
       languages: "Languages & Frameworks",
       apis: "APIs & Architecture",
       data: "Data & Messaging",
-      frontend: "Frontend & Mobile",
+      frontend: "Frontend, Mobile & Desktop",
       devops: "DevOps & Tooling",
     },
   },
@@ -38,6 +38,8 @@ const en: SiteContent = {
     descriptions: {
       "service-utils": "A comprehensive Kotlin library that streamlines Spring Boot development with ready-to-use utilities, base abstractions and ecosystem helpers.",
       "coding-principles": "An agent skill for Claude Code, Codex and Antigravity that steers generated code toward readable, minimal, modular design — patterns only when a concrete signal calls for them.",
+      "havit-console": "A lightweight, open-source control center for Havit gaming peripherals — one small Tauri app in place of heavy, closed vendor software, built on clean-room protocol reverse engineering.",
+      "open-trcc": "An open-source control center for Thermalright Digital ARGB and Vision coolers on Linux, Windows and macOS — live CPU/GPU telemetry and lighting control over USB HID.",
       "paytr-java-sdk": "A Kotlin/Java SDK with a factory class for seamless PayTR payment-gateway integration: payment requests, callback verification and refunds, fully configurable.",
       "simple-backup": "A modern self-hosted database backup manager: automated scheduling, REST API, webhooks and Docker support for MySQL, PostgreSQL and MongoDB.",
       "keycloak-shadcn": "A modern Keycloak theme starter built with Keycloakify v11, React 18 and shadcn/ui — 21+ customised pages, multi-language support and Tailwind styling.",

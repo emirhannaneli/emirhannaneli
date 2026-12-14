@@ -27,7 +27,7 @@ const tr: DeepPartial<SiteContent> = {
       languages: "Diller & Framework'ler",
       apis: "API & Mimari",
       data: "Veri & Mesajlaşma",
-      frontend: "Frontend & Mobil",
+      frontend: "Frontend, Mobil & Masaüstü",
       devops: "DevOps & Araçlar",
     },
   },
@@ -38,6 +38,8 @@ const tr: DeepPartial<SiteContent> = {
     descriptions: {
       "service-utils": "Spring Boot geliştirmesini hızlandıran; hazır yardımcılar, temel soyutlamalar ve ekosistem araçları sunan kapsamlı bir Kotlin kütüphanesi.",
       "coding-principles": "Claude Code, Codex ve Antigravity için, üretilen kodu okunabilir, sade ve modüler tasarıma yönlendiren bir agent skill — tasarım desenleri yalnızca somut bir ihtiyaç olduğunda.",
+      "havit-console": "Havit oyuncu çevre birimleri için hafif, açık kaynak bir kontrol merkezi — ağır ve kapalı üretici yazılımı yerine tek, küçük bir Tauri uygulaması; protokoller clean-room tersine mühendislikle çözüldü.",
+      "open-trcc": "Linux, Windows ve macOS'ta Thermalright Digital ARGB ve Vision soğutucular için açık kaynak bir kontrol merkezi — USB HID üzerinden canlı CPU/GPU telemetrisi ve aydınlatma kontrolü.",
       "paytr-java-sdk": "PayTR ödeme ağ geçidiyle sorunsuz entegrasyon için factory sınıfı içeren Kotlin/Java SDK'sı: ödeme talepleri, callback doğrulama ve iadeler — tamamen yapılandırılabilir.",
       "simple-backup": "Modern, kendi sunucunuzda barındırılan veritabanı yedekleme yöneticisi: otomatik zamanlama, REST API, webhook ve MySQL, PostgreSQL, MongoDB için Docker desteği.",
       "keycloak-shadcn": "Keycloakify v11, React 18 ve shadcn/ui ile geliştirilen modern bir Keycloak tema başlangıcı — 21+ özelleştirilmiş sayfa, çoklu dil desteği ve Tailwind stili.",
@@ -58,7 +60,7 @@ const tr: DeepPartial<SiteContent> = {
     sub: "Backend ve full-stack fırsatlara, freelance işlere ve açık kaynak iş birliklerine açığım. İstediğiniz zaman ulaşın.",
   },
   footer: { note: "Özenle tasarlandı & geliştirildi" },
-  glossary: { Microservices: "Mikroservis", "Unit Testing": "Birim Testi", Library: "Kütüphane", Payments: "Ödeme", "AI Agents": "AI Ajanları", "Clean Code": "Temiz Kod" },
+  glossary: { Microservices: "Mikroservis", "Unit Testing": "Birim Testi", Library: "Kütüphane", Payments: "Ödeme", "AI Agents": "AI Ajanları", "Clean Code": "Temiz Kod", Hardware: "Donanım" },
 };
 
 export default tr;
