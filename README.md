@@ -1,28 +1,42 @@
-<h1 align="center">Hi 👋, I'm Emir</h1>
-<h3 align="center">A passionate backend developer from Turkey</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Emirhan Naneli — Full-Stack Developer. Scalable backends in Kotlin & Spring Boot, and the products on top." width="100%">
+</picture>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=emirhannaneli&label=Profile%20views&color=0e75b6&style=flat" alt="emirhannaneli" /> </p>
-
-- 🌱 I’m currently learning **Backend Development**
-
-- 💬 Ask me about **spring boot, java, kotlin**
-
-- 📫 How to reach me **emirhannaneli@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/emirhannaneli/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="emirhannaneli" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/18353450" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="18353450" height="30" width="40" /></a>
-<a href="https://instagram.com/emirhnnaneli" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="emirhnnaneli" height="30" width="40" /></a>
-<a href="https://discord.gg/Emirman#1881" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Emirman#1881" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://emirman.dev">emirman.dev</a> ·
+  <a href="https://www.linkedin.com/in/emirhannaneli/">LinkedIn</a> ·
+  <a href="https://stackoverflow.com/users/18353450/emirhan-naneli">Stack Overflow</a> ·
+  <a href="mailto:emirhannaneli@gmail.com">emirhannaneli@gmail.com</a> ·
+  <a href="https://emirman.dev/cv.pdf">CV</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,kotlin,spring,gradle,maven,postman,selenium,graphql,kafka,rabbitmq,mongo,redis,postgres,mysql,apollo,docker,kubernetes,prometheus,grafana,python,js,ts,react,nextjs,linux,bash,git" />
-  </a>
-</p>
+I design microservice backends and secure, high-performance APIs with Kotlin and Spring Boot, then build the web and mobile products that sit on top of them with Next.js, React and React Native. Four-plus years in, I still prefer owning a feature from the data model to the shipped screen.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=emirhannaneli" alt="emirhannaneli" /></p>
+**Now:** building Turdex, a Moscow-based business management platform (stock, HR, finance, jobs, documents), remotely from Türkiye. Kotlin on Spring Boot 4 with PostgreSQL and Elasticsearch behind REST and GraphQL, Next.js web apps, a React Native ops app, and Python agents for document extraction.
 
+**Before:** backend developer at Saganetwork, building ERP, CRM and marketing platforms on Java and Kotlin microservices.
+
+## Open source
+
+Most of these run in production.
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [keycloak-shadcn](https://github.com/emirhannaneli/keycloak-shadcn) | Keycloak theme starter with 21+ customised pages and multi-language support | React, Keycloakify, shadcn/ui |
+| [simple-backup](https://github.com/emirhannaneli/simple-backup) | Self-hosted database backup manager with scheduling, a REST API and webhooks for MySQL, PostgreSQL and MongoDB | TypeScript, Docker |
+| [service-utils](https://github.com/emirhannaneli/service-utils) | Utilities, base abstractions and ecosystem helpers that cut Spring Boot boilerplate | Kotlin, Spring Boot |
+| [paytr-java-sdk](https://github.com/emirhannaneli/paytr-java-sdk) | PayTR payment gateway SDK: payment requests, callback verification and refunds | Kotlin, Java |
+
+## Stack
+
+| | |
+| --- | --- |
+| **Backend** | Kotlin, Java, Spring Boot, Spring Cloud, Spring Security, Hibernate, REST, GraphQL, WebSocket, OAuth2 |
+| **Data & messaging** | PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, Kafka, RabbitMQ |
+| **Web & mobile** | TypeScript, React, Next.js, React Native, Expo, Tailwind CSS |
+| **Ops** | Docker, Kubernetes, Docker Swarm, Vault, Grafana, Linux |
+
+## Contact
+
+Open to backend and full-stack roles, freelance work and open-source collaboration: [emirhannaneli@gmail.com](mailto:emirhannaneli@gmail.com)
