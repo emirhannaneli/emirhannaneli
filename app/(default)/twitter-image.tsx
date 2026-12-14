@@ -1,6 +1,6 @@
 import { ogCard, OG_SIZE } from "@/lib/og-card";
 
-export const alt = "Emirhan Naneli — Backend Developer";
+export const alt = "Emirhan Naneli | Full-Stack Developer";
 export const size = OG_SIZE;
 export const contentType = "image/png";
 

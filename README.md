@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" alt="Emirhan Naneli — Full-Stack Developer. Scalable backends in Kotlin & Spring Boot, and the products on top." width="100%">
+  <img src="./assets/banner-light.svg" alt="Emirhan Naneli, Full-Stack Developer. Scalable backends in Kotlin & Spring Boot, and the products on top." width="100%">
 </picture>
 
 <p align="center">

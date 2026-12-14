@@ -15,7 +15,7 @@ export function Contact({ content }: { content: SiteContent }) {
         <div className="emn-panel-2 relative overflow-hidden rounded-[30px] p-[clamp(34px,5vw,64px)]">
           <div aria-hidden className="pointer-events-none absolute -top-1/3 right-[-15%] h-[150%] w-[60%]" style={{ background: "radial-gradient(circle, var(--accent-soft), transparent 70%)", filter: "blur(50px)" }} />
           <div className="relative">
-            <div className="mb-[18px] font-mono text-[13px] tracking-[.04em]" style={{ color: "var(--accent)" }}>05 — {contact.kicker}</div>
+            <div className="mb-[18px] font-mono text-[13px] tracking-[.04em]" style={{ color: "var(--accent)" }}>05 · {contact.kicker}</div>
             <h2 id="contact-h" className="m-0 mb-4 max-w-[14em] font-display text-[clamp(34px,5.5vw,62px)] font-extrabold leading-[1.02] tracking-[-.025em]">{contact.heading}</h2>
             <p className="m-0 mb-9 max-w-[34em] text-[clamp(15px,1.9vw,18px)]" style={{ color: "var(--dim)" }}>{contact.sub}</p>
             <div className="mb-[38px] flex flex-wrap gap-[14px]">

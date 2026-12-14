@@ -17,7 +17,7 @@ export function HeroEditorial({ content }: { content: SiteContent }) {
       </Reveal>
       <Reveal delay={60}>
         <h1 className="emn-hero-edit m-0 mb-[26px] font-display font-extrabold leading-[.9] tracking-[-.04em]" style={{ fontSize: "clamp(56px,11vw,150px)" }}>
-          <span className="emn-sr-only">{profile.name} — {hero.headline.top} {hero.headline.bottom}</span>
+          <span className="emn-sr-only">{profile.name}, {hero.headline.top} {hero.headline.bottom}</span>
           <span aria-hidden>{hero.headline.top}<br /><span style={{ color: "transparent", WebkitTextStroke: "2px var(--text)", textShadow: "0 0 18px var(--bg), 0 0 6px var(--bg)" }}>{hero.headline.bottom}</span></span>
         </h1>
       </Reveal>
