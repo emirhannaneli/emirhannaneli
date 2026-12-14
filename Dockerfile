@@ -7,13 +7,9 @@ WORKDIR /app
 # --- Install dependencies ---
 FROM base AS deps
 COPY package.json package-lock.json* ./
-# The committed lockfile is generated on Windows, so it only records the
-# win32 native optional packages — the Linux builds of lightningcss and
-# @tailwindcss/oxide (needed by Tailwind v4) are absent from its tree. Both
-# `npm ci` and `npm install` honor that incomplete tree and skip them, which
-# breaks `next build`. Drop the lock so npm resolves the linux-x64-gnu
-# binaries fresh for this image.
-RUN rm -f package-lock.json && npm install --no-audit --no-fund
+# The lockfile is generated on Linux and lists every platform's native
+# optional packages (lightningcss, @tailwindcss/oxide), so a clean install works.
+RUN npm ci --no-audit --no-fund
 
 # --- Build ---
 FROM base AS builder

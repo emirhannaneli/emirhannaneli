@@ -52,7 +52,7 @@ export const skillGroups = [
 /** Projects (descriptions are translated in lib/content/* by id). */
 export const projects = [
   { id: "service-utils", title: "Service Utils", lang: "Kotlin", dotColor: "#a97bff", year: "2023", stars: "1", tags: ["Kotlin", "Spring Boot", "Library"], link: "https://github.com/emirhannaneli/service-utils" },
-  { id: "modular-portal", title: "Modular Portal", lang: "Kotlin", dotColor: "#a97bff", year: "2024", stars: "0", tags: ["Kotlin", "Spring Boot", "Modular"], link: "https://github.com/emirhannaneli/modular-portal" },
+  { id: "coding-principles", title: "coding-principles", lang: "Shell", dotColor: "#89e051", year: "2026", stars: "1", tags: ["AI Agents", "Agent Skill", "Clean Code"], link: "https://github.com/emirhannaneli/coding-principles" },
   { id: "paytr-java-sdk", title: "PayTR Java SDK", lang: "Kotlin", dotColor: "#a97bff", year: "2024", stars: "0", tags: ["Kotlin", "Payments", "SDK"], link: "https://github.com/emirhannaneli/paytr-java-sdk" },
   { id: "simple-backup", title: "simple-backup", lang: "TypeScript", dotColor: "#3da9fc", year: "2025", stars: "1", tags: ["TypeScript", "Docker", "DevOps"], link: "https://github.com/emirhannaneli/simple-backup" },
   { id: "keycloak-shadcn", title: "keycloak-shadcn", lang: "TypeScript", dotColor: "#3da9fc", year: "2025", stars: "8", tags: ["React", "Keycloak", "shadcn/ui"], link: "https://github.com/emirhannaneli/keycloak-shadcn" },
